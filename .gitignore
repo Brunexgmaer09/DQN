@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+logs/
+modelos_pendulo_dqn/
+.vscode/
+.idea/
+*.egg-info/
+dist/
+build/
